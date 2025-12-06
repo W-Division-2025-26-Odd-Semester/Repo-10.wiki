@@ -1,7 +1,0 @@
-|S.No | Roll.No | Name | USN | Email Id | Mobile.No |
-|1|2307|Nikhil|01fe25bee008|01fe25bee008@kletech.ac.in|9019519053|
-|2|2315|Rohit B Hiremath|01fe25bee016|01fe25bee016@kletech.ac.in|9742681642|
-|3|2351|Adarsh S Shet|01fe25bee052|01fe25bee052@kletech.ac.in|9632625463|
-|4|2352|Janhavi Dasari|01fe25bee053|01fe25bee053@kletech.ac.in|9141083828|
-|5|2353|Nandini Ramesh Shindhe|01fe25bee054|01fe25bee054@kletech.ac.in|8310636515|
-|6|2357|Vikramaditya|01fe25bee058|01fe25bee058@kletech.ac.in|8618666364|
