@@ -53,6 +53,8 @@
 ![WhatsApp Image 2026-01-07 at 3 58 55 PM](https://github.com/user-attachments/assets/fb57c95d-18b1-4ba6-8a31-c632dedea4f9)
 
 ### BOM 
+| Sl. no| part name/ drawing| person responsible | Nmae of the material | Specification | qty|
+|--------|-----------------|----------------------|---------------------|---------------|-----|
 | 1 | Rod (Aluminium rod) | 8 mm | 2 |
 | 2 | Threaded rod | 7.5 mm | 1 |
 | 3 | Rod (Aluminium rod) | 12 mm | 1 |
