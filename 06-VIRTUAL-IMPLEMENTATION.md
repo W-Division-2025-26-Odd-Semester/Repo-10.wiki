@@ -52,4 +52,24 @@
 ### 6.4 FLOW CHART
 ![WhatsApp Image 2026-01-07 at 3 58 55 PM](https://github.com/user-attachments/assets/fb57c95d-18b1-4ba6-8a31-c632dedea4f9)
 
-
+### BOM 
+1 | Rod (Aluminium rod) | 8 mm | 2
+2 | Threaded rod | 7.5 mm | 1
+3 | Rod (Aluminium rod) | 12 mm | 1
+4 | Base plate (Acrylic sheet) | 6 mm | 1
+5 | Spacer (Acrylic sheet) | 4 mm | 2
+6 | Spacer (Acrylic sheet) | 4 mm | 1
+7 | Spacer (Acrylic sheet) | 4 mm | 1
+8 | Spacer (Acrylic sheet) | 6 mm | 1
+9 | Spacer (Acrylic sheet) | 4 mm | 1
+10 | Nylon rod | 25 mm | 1
+11 | Nylon rod | 12 mm | 1
+12 | Rectangular sheet (Acrylic) | 6 mm | 2
+13 | Acrylic sheet | 4 mm | 1
+14 | L-D Acrylic sheet | 7.2 mm | 3
+15 | Nylon rod | 20 mm | 1
+16 | Rectangular sheet (Acrylic) | 6 mm | 2
+17 | Nylon rod | 20 mm | 2
+18 | Screw | 5 mm | 10
+19 | Fev Quick | — | 1
+20 | Acrylic sheet | 8 mm | 5
