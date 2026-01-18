@@ -9,3 +9,7 @@
 
 # FINAL MODEL
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/ccd5f4c7-9d68-44bd-8ded-d5e8af091d92" />
+
+##BOM SHEET
+<img width="1080" height="1462" alt="image" src="https://github.com/user-attachments/assets/d9e480d8-d400-40c8-9c8f-71b275b451a2" />
+<img width="1060" height="1488" alt="image" src="https://github.com/user-attachments/assets/8eff770b-b2ec-47fc-953e-6004238c10ac" />
