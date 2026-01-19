@@ -52,26 +52,26 @@
 ![WhatsApp Image 2026-01-07 at 3 58 55 PM](https://github.com/user-attachments/assets/fb57c95d-18b1-4ba6-8a31-c632dedea4f9)
 
 ### BOM 
-| Sl. no| part name/ drawing| Specification | qty|
-|--------|-----------------|----------------------|---------------------|---------------|-----|
-| 1 | Rod (Aluminium rod) | 8 mm | 2 |
-| 2 | Threaded rod | 7.5 mm | 1 |
-| 3 | Rod (Aluminium rod) | 12 mm | 1 |
-| 4 | Base plate (Acrylic sheet) | 6 mm | 1 |
-| 5 | Spacer (Acrylic sheet) | 4 mm | 2 |
-| 6 | Spacer (Acrylic sheet) | 4 mm | 1 |
-| 7 | Spacer (Acrylic sheet) | 4 mm | 1 |
-| 8 | Spacer (Acrylic sheet) | 6 mm | 1 |
-| 9 | Spacer (Acrylic sheet) | 4 mm | 1 |
-| 10 | Nylon rod | 25 mm | 1 |
-| 11 | Nylon rod | 12 mm | 1 |
-| 12 | Rectangular sheet (Acrylic) | 6 mm | 2 |
-| 13 | Acrylic sheet | 4 mm | 1 |
-| 14 | L-D Acrylic sheet | 7.2 mm | 3 |
-| 15 | Nylon rod | 20 mm | 1 |
-| 16 | Rectangular sheet (Acrylic) | 6 mm | 2 |
-| 17 | Nylon rod | 20 mm | 2 |
-| 18 | Screw | 5 mm | 10 |
-| 19 | Fev Quick | — | 1 |
-| 20 | Acrylic sheet | 8 mm | 5 | 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+| Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Specification | Qty|
+| -- | -------------------------|--------------------|----------------------|---------------|----|
+| 1 | rod | rohit | aluminium rod | 8mm*420mm | 2 |
+| 2 | Threaded rod | nandini | nylon | 7.5mm*420mm | 1 |
+| 3 | baseplate | nikhil | acrylricsheet | 6mm*420mm | 1 |
+| 4 | spur gear | janvi | acrylricsheet | 4mm*5mm | 2 |
+| 5 | spur gear | vikram | acylricsheet | 8mm*4mm | 1 |
+| 6 | spur gear | adarsh | acrylicsheet | 120mm*4mm | 1 |
+|7 | spur gear | rohit | acrylic sheet | 4mm*12mm | 1 |
+| 8 | rod | nandini | nylon rod | 195mm*25mm | 1 |
+| 9 | sheet | nikhil | acrylicsheet | 6mm*120mm | 2 |
+| 10 | gear | janhavi | acrylicsheet | 12.8mm | 1 |
+| 11 | rod | rohit | nylon rod | 20mm*4mm | 1 |
+| 12 | sheet | rohit | acrylic sheet | 6mm*120mm | 1 |
+| 13 | screw | nandini | screw | 5mm*10mm | 10 |
+| 14 | rod | janhavi | aluminium rod | 15mm*250mm | 1 |
 
+<!--EndFragment-->
+</body>
+</html>
