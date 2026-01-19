@@ -52,9 +52,7 @@
 ![WhatsApp Image 2026-01-07 at 3 58 55 PM](https://github.com/user-attachments/assets/fb57c95d-18b1-4ba6-8a31-c632dedea4f9)
 
 ### BOM 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 | Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Specification | Qty|
 | -- | -------------------------|--------------------|----------------------|---------------|----|
 | 1 | rod | rohit | aluminium rod | 8mm*420mm | 2 |
